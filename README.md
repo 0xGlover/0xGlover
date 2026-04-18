@@ -59,8 +59,7 @@ Tools        │  Freshservice · Syncthing · Bitwarden · Obsidian
 goals = [
     "CEH",          # Certified Ethical Hacker
     "OSCP",         # Offensive Security
-    "CNH",          # porque dirigir também é importante
-]
+    ]
 
 status = "em execução"
 ```
