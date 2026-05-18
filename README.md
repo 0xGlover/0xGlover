@@ -5,7 +5,7 @@
 ```
 ┌─────────────────────────────────────────────────────────────────┐
 │                                                                   │
-│   0x47 0x6C 0x6F 0x76 0x65 0x72   →   0xGlover                 │
+│   0x47 0x6C 0x6F 0x76 0x65 0x72   →   0xg10v3r                 │
 │                                                                   │
 │   [ IAM Analyst ]  [ InfoSec ]  [ Linux ]                       │
 │                                                                   │
@@ -18,14 +18,14 @@
 
 ```bash
 $ whoami
-0xGlover
+0xg10v3r
 
 $ cat /etc/identity
 Role:        Junior IAM Analyst
 Focus:       Identity & Access Management · Information Security
 Certs:       ISO/IEC 27001:2022 Associate
 Pursuing:    CEH · OSCP
-OS:          Void Linux — GNOME
+OS:          Void Linux — i3wm
 ```
 
 ---
@@ -47,7 +47,7 @@ DAC  ──►  MAC  ──►  RBAC  ──►  Zero Trust
 Identity     │  Active Directory · Entra ID · Microsoft Graph · GCP IAM
 Security     │  ISO 27001 · Hardening · Privilege Management
 Scripting    │  PowerShell · Bash · Python
-OS           │  Void Linux · GNOME · systemd-free
+OS           │  Void Linux · i3wm · systemd-free
 Tools        │  Freshservice · Syncthing · Bitwarden · Obsidian
 ```
 
